@@ -1,0 +1,17 @@
+1) write the difference between char and varchar.
+2) write the difference between DBMS AND RDBMS.
+3) write the difference between SQL AND MY SQL.
+4) write the difference between Primary key and foreign key.
+5) write the difference between single row function and multi row function.
+6) write the difference between inner joint and outer joint.
+7) write the difference between left outer joint, right outer joint, full outer joint.
+8) write the difference between where class and having class.
+9) write the difference between delete truncate and drop.
+10)write the difference between views and tables.
+11)what is index and explain its types.
+12)queries on sub queries.
+13)queries on joins with syntax and real time examples like customer and orders table employee and department table etc.
+14)DDL,DML,DCL,TCL Statements with definition and syntax.
+15)queries on pseudo query and co-related sub queries
+16)difference between co-related and sub queries.
+17)queries on multi row function.
